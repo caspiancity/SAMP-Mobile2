@@ -307,7 +307,7 @@ void DoInitStuff()
 		}
 		InitFPSFix(fpsLimit);
 
-		pNetGame = new CNetGame("gta-irz.com", 7777, "Luca_Runky", "");
+		pNetGame = new CNetGame("188.127.241.74", 2483, pSettings->Get().szNickName, pSettings->Get().szPassword);
 		bNetworkInited = true;
 
         FLog("DoInitStuff end");
