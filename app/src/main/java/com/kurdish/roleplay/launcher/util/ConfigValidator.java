@@ -21,8 +21,8 @@ public class ConfigValidator {
                     StringBuilder sb = new StringBuilder();
                     sb.append("[client]\n");
                     sb.append("name=AndroidUser\n");
-                    sb.append("host=127.0.0.1\n");
-                    sb.append("port=7777\n");
+                    sb.append("host=188.127.241.74\n");
+                    sb.append("port=2483\n");
                     sb.append("password=\n");
                     sb.append("version=0.3.7\n\n");
                     sb.append("[gui]\n");
